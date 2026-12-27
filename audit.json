@@ -1,0 +1,4388 @@
+{
+  "source": "https://github.com/kygsmsc/tvbox-config",
+  "original": 400,
+  "retained": 163,
+  "removed": [
+    {
+      "key": "gaotian_drpy_js_豆瓣",
+      "name": "搜索 | 豆瓣[js]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "drpy_js_磁力熊搜索",
+      "name": "搜索 | 磁力熊[js]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "直播转点播",
+      "name": "📺︎┃电视┃点播",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "lf_js_search",
+      "name": "搜索 | 路飞[js]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "虎牙直播js",
+      "name": "🐯┃虎牙┃直播",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "drpy_js_荐片",
+      "name": "影视 | 荐片[js]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_XYQBiu_斗鱼",
+      "name": "🐟┃斗鱼┃直播",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "lf_js_p2p",
+      "name": "路飞 | 磁力[js]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "lf_js_lf_live",
+      "name": "电视 | 直播[js]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "豆瓣",
+      "name": "搜索 | 豆瓣[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "TGYunPanLocal",
+      "name": "搜索 | TG[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Youtube",
+      "name": "视频 | Youtube[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "AliShareEBook",
+      "name": "书籍 | 分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "荐片弹幕版",
+      "name": "弹幕 | 荐片[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Bdys_spider",
+      "name": "弹幕 | 哔滴[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "PushShare",
+      "name": "弹幕 | 资源分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "PikPakShare",
+      "name": "弹幕 | PikPak分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "贱贱",
+      "name": "🐭┃贱贱┃P2P",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "AliShare",
+      "name": "弹幕 | 影视分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "ThunderShare",
+      "name": "弹幕 | 迅雷分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "QuarkShare",
+      "name": "弹幕 | 夸克分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "115Share",
+      "name": "弹幕 | 115分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "UCShare",
+      "name": "弹幕 | UC分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "SambaShare",
+      "name": "弹幕 | Samba分享[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_nkvlog",
+      "name": "💢┃耐看┃电影",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Wogg",
+      "name": "弹幕 | 玩偶[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_Free",
+      "name": "💰️┃Free┃影院",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Wobg",
+      "name": "弹幕 | 表哥[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "yydsys",
+      "name": "弹幕 | 老哥[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "蜡笔网盘",
+      "name": "弹幕 | 蜡笔[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Mogg",
+      "name": "网盘 | 木偶哥哥[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "土豆",
+      "name": "网盘 | 土豆[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "小米网盘",
+      "name": "网盘 | 小米[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Xinshijue",
+      "name": "弹幕 | 新视觉[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Moli",
+      "name": "弹幕 | HDmoli[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Bt0",
+      "name": "弹幕 | 不太灵[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "ddys",
+      "name": "弹幕 | 低端[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "美剧迷",
+      "name": "弹幕 | 美剧迷[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "云播影视",
+      "name": "☁️┃云播┃影视",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Ppxzy",
+      "name": "弹幕 | 皮皮虾[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "虎虎1",
+      "name": "🐯┃虎虎┃影视",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "gaotian_新6V",
+      "name": "弹幕 | 新6V[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "4KHDR",
+      "name": "弹幕 | 4KHDR[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_兄弟",
+      "name": "💢┃兄弟┃影视",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "校长影视",
+      "name": "弹幕 | 校长[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "团长资源",
+      "name": "弹幕 | 团长[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Hdhive",
+      "name": "弹幕 | 影巢[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Panta",
+      "name": "弹幕 | 盘Ta[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_hanjulao",
+      "name": "🏵┃韩剧┃高清",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "YunPan",
+      "name": "弹幕 | 云盘[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "XYQH_JOJO",
+      "name": "🍁┃久久┃影视",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Wo4k",
+      "name": "弹幕 | 玩偶4k[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_XYQHiker_VSYY",
+      "name": "🎦┃VS┃影院",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Xpanpan",
+      "name": "弹幕 | 小盘盘[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_XYQ素白白",
+      "name": "⛈┃素白白┃影视",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Gaoqing",
+      "name": "弹幕 | 高清网[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_XYQ电影牛",
+      "name": "🍖┃电影牛┃影院",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "音范丝",
+      "name": "弹幕 | 音范丝[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "TGYunPan",
+      "name": "网盘 | TG搜索[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "YingSo",
+      "name": "磁力 | 影搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "盘友圈",
+      "name": "网盘 | 盘友圈",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "88Pan",
+      "name": "网盘 | 88网盘[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "聚短视频js",
+      "name": "📽️聚短┃视频",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "PikaSo",
+      "name": "网盘 | 皮卡搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "有声小说js",
+      "name": "🎧有声┃小说",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "csp_HunHePan",
+      "name": "网盘 | 混合盘[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "秒搜",
+      "name": "网盘 | 秒搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Libvio",
+      "name": "网盘 | LIBVIO[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "DaPanSo",
+      "name": "网盘 | 大盘搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "Qianfan",
+      "name": "网盘 | 千帆[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "YunSo",
+      "name": "网盘 | 小云[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "YunPanOne",
+      "name": "网盘 | 云盘[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "gaotian_Gitcafe",
+      "name": "阿里 | 纸条[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "小紙條",
+      "name": "阿里 | 小紙條[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "gaotian_七夜",
+      "name": "阿里 | 七夜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "drpy_js_lf_p2p",
+      "name": "💣┃磁力p2p┃搜索",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "盤搜索",
+      "name": "阿里 | 盤搜索[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "找資源",
+      "name": "阿里 | 找資源[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "易搜",
+      "name": "阿里 | 易搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "盘搜",
+      "name": "阿里 | 盘搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "UP云搜",
+      "name": "阿里 | up云搜[jar]",
+      "reason": "unresolved_relative_path"
+    },
+    {
+      "key": "drpy_js_豆瓣",
+      "name": "🔥聚玩盒子4K",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Czsapp",
+      "name": "🏭厂长",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "https://www.czzy55.com/",
+          "ok": false,
+          "status": "200",
+          "bytes": 2355,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "360",
+      "name": "360",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "小胡",
+      "name": "🔥┃小胡┃4K",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xh1.xn--yetu07f.icu/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: xh1.xn--yetu07f.icu",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_YQKan",
+      "name": "🌎一起看",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_KungFu404",
+      "name": "🔥┃设置Token",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "nbys",
+      "name": "泥巴(墙)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Mp4Mov",
+      "name": "🧲┃Mp4┃4k",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_NanGua",
+      "name": "🎃南瓜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "dbokutv_key",
+      "name": "🐼｜独播库",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://files.catbox.moe/gd1tos.js",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Alist",
+      "name": "Alist(SP)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_SeedHub",
+      "name": "🧲┃SeedHub┃4k",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "酷看",
+      "name": "💡酷看",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "电影天堂",
+      "name": "影视 | 电影天堂",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to caiji.dyttzyapi.com port 80 after 5004 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_lez",
+      "name": "乐猪(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_SixV",
+      "name": "💕┃磁力┃4K",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://github.moeyy.xyz/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to github.moeyy.xyz port 443 after 5006 ms: Timeout was reached",
+          "md5": null
+        },
+        {
+          "url": "https://www.6vdy.org/",
+          "ok": false,
+          "status": "200",
+          "bytes": 52114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "率率",
+      "name": "🌸率率",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "天涯采集",
+      "name": "影视 | 天涯",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://tyyszy.com/api.php/provide/vod",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (56) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_XBPQ_6080",
+      "name": "6080电影(XBPQ)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "七新",
+      "name": "👼┃七新┃2K",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:88/hccx/HeChengChaXiu.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:88/hccx/七新影视.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "萌米",
+      "name": "👀萌米",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "量子",
+      "name": "影视 | 量子[直连]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://cj.lziapi.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to cj.lziapi.com port 443 after 5006 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_XBPQ_南瓜影视",
+      "name": "南瓜影视",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "https://www.ngys8.com/vodshow/id/{cateId}/page{catePg}.html",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: www.ngys8.com",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "一起看",
+      "name": "❤┃一起┃2K",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "星奇",
+      "name": "💥星奇",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_biubiu_短视频",
+      "name": "️短视频(XB)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "在线┃直播1",
+      "name": "📺┃竞技┃直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Jianpian",
+      "name": "🧲荐片",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://api2.rinhome.com",
+          "ok": false,
+          "status": "200",
+          "bytes": 1326,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "索尼",
+      "name": "影视 | 索尼[直连]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to suoniapi.com port 443 after 5006 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_zxzj",
+      "name": "在线之家(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "http://home.jundie.top:666/json/XBiu/zxzj.json",
+          "ok": false,
+          "status": "401",
+          "bytes": 63,
+          "reason": "HTTP 401",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "在线┃直播2",
+      "name": "📺┃网红┃直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://alist.xn--z7x900a.live/ddrpy2.m.js",
+          "ok": false,
+          "status": "404",
+          "bytes": 885,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "http://alist.xn--z7x900a.live/JustLive.js",
+          "ok": false,
+          "status": "404",
+          "bytes": 885,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_DiDuan",
+      "name": "📺低端",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "极速资源",
+      "name": "影视 | 极速[直连]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to jszyapi.com port 443 after 5000 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_auete",
+      "name": "AUETE(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "http://home.jundie.top:666/json/XBiu/auete.json",
+          "ok": false,
+          "status": "401",
+          "bytes": 63,
+          "reason": "HTTP 401",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "cctv",
+      "name": "📺┃央视┃大全",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:88/hccx/HeChengChaXiu.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:88/hccx/央视大全.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Auete",
+      "name": "🐼奥特",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "https://auete.pro/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) LibreSSL/3.3.6: error:1404B438:SSL routines:ST_CONNECT:tlsv1 alert internal error",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_lib",
+      "name": "LIB(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "FirstAid",
+      "name": "科普 | 急救[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "py_cctv_少儿",
+      "name": "📺┃央视┃少儿",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:88/hccx/HeChengChaXiu.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:88/hccx/py_央视少儿.py",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_MLYS",
+      "name": "🐴毛驴",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "https://www.maolvys.com/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "xiaoma_率率",
+      "name": "影视 | 率率[直连]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to suoniapi.com port 443 after 5005 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xbpq_lgyy",
+      "name": "蓝光影院(XBPQ)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: lgyy.tv",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "酷狗",
+      "name": "音频 | 酷狗[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "央视经典",
+      "name": "📺┃央视┃经典",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:88/hccx/HeChengChaXiu.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:88/hccx/哔哩经典.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Xinsj",
+      "name": "✨新视觉",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "https://www.hdmyy.com/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: www.hdmyy.com",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_lgyys",
+      "name": "蓝光影院(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: lgyy.tv",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Iktv",
+      "name": "MV | KTV[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_360影视",
+      "name": "🧡┃360┃官源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "https://jihulab.com/yw88075/tvbox/-/raw/main/dr/lib/drpy2.min.js",
+          "ok": false,
+          "status": "404",
+          "bytes": 2532,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "https://jihulab.com/yw88075/tvbox/-/raw/main/dr/js/360%E5%BD%B1%E8%A7%86.js",
+          "ok": false,
+          "status": "404",
+          "bytes": 2532,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Bttwoo",
+      "name": "✌比特",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "暴風",
+      "name": "影视 | 暴風[直连]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to bfzyapi.com port 443 after 5003 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_ddys",
+      "name": "低端影视(DRPY)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+          "ok": false,
+          "status": "401",
+          "bytes": 63,
+          "reason": "HTTP 401",
+          "md5": null
+        },
+        {
+          "url": "http://home.jundie.top:666/JS/dr_py/js/ddys.js",
+          "ok": false,
+          "status": "401",
+          "bytes": 63,
+          "reason": "HTTP 401",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Yinyuetai",
+      "name": "MV | 音悦台[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "初恋资源",
+      "name": "🧡┃初恋┃官源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://video.adminqt.cn/api.php/provide/vod/",
+          "ok": false,
+          "status": "429",
+          "bytes": 0,
+          "reason": "HTTP 429",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Lib",
+      "name": "🔷LibVio",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "https://www.libvio.pw/",
+          "ok": false,
+          "status": "403",
+          "bytes": 44,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_akjs",
+      "name": "爱看机器人(DRPY)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+          "ok": false,
+          "status": "401",
+          "bytes": 63,
+          "reason": "HTTP 401",
+          "md5": null
+        },
+        {
+          "url": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js",
+          "ok": false,
+          "status": "401",
+          "bytes": 63,
+          "reason": "HTTP 401",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "小柚",
+      "name": "🍊┃小柚┃App",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Kuaikan",
+      "name": "👀快看",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_zbk",
+      "name": "真不卡(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "https://www.zbkk.net/vodshow/{cateId}--------{catePg}---.html",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to www.zbkk.net port 443 after 5003 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "南坊",
+      "name": "🎃┃南坊┃App",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Kunyu77",
+      "name": "👒酷云七七",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_ysgc",
+      "name": "影视工厂(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "xiaohezi_360",
+      "name": "💘360",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_xb_cokemv",
+      "name": "cokemv(XBiu)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        },
+        {
+          "url": "https://cokemv.me/vodshow/{cateId}--------{catePg}---.html",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to cokemv.me port 443 after 5006 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "天天",
+      "name": "弹幕 | 天天[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://op.ysdqjs.cn$$$null$$$1",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (3) URL rejected: Bad hostname",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "耐看",
+      "name": "🕶┃耐看┃影视",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xiaohu.xzam.cn/XBPQ/nk.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: xiaohu.xzam.cn",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "xiaohezi_csp_SixV",
+      "name": "🧲新6V",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://www.xb6v.com/",
+          "ok": false,
+          "status": "200",
+          "bytes": 52114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_XBPQ_98影院",
+      "name": "98影院(XBPQ)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "追剧",
+      "name": "弹幕 | 追剧[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://app.kzjtv.com$$$null$$$1",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (3) URL rejected: Bad hostname",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_南瓜",
+      "name": "🎃┃南瓜┃App",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Anime1",
+      "name": "🌸动漫",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Gitcafe",
+      "name": "小纸条(新)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "NanGua",
+      "name": "弹幕 | 南瓜[jar]",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 1620577,
+          "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_萌米",
+      "name": "👀┃萌米┃App",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Dm84",
+      "name": "🚌动漫巴士",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "zxzj",
+      "name": "🍊┃在线┃外剧",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://www.zxzjhd.com/",
+          "ok": false,
+          "status": "200",
+          "bytes": 49896,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "xiaoma_电影天堂",
+      "name": "️天堂┃采集",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to caiji.dyttzyapi.com port 80 after 5002 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "找资源",
+      "name": "找资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "繁星",
+      "name": "💥┃繁星┃App",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Ying",
+      "name": "🌸樱花动漫",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "dr_兔小贝",
+      "name": "📚儿童┃启蒙",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to git.yylx.win port 443 after 5003 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "upyunsou",
+      "name": "Up云搜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Nmys",
+      "name": "🌾┃农民┃直连",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/nmys.json",
+          "ok": false,
+          "status": "200",
+          "bytes": 114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Ysj",
+      "name": "📮异世界",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "yisou",
+      "name": "宜搜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "荐片",
+      "name": "🧲┃荐片┃磁力",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:55/lib/drpy2.min.js",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:55/lib/jianpian.js",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Duanju",
+      "name": "🎭短剧",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://aiduanju.vip/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: aiduanju.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "厂长",
+      "name": "📔┃厂长┃不卡",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://www.czzy77.com/",
+          "ok": false,
+          "status": "200",
+          "bytes": 2355,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "AliPS",
+      "name": "AliPS",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://home.jundie.top:81/jar/top98_1.jar",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "77",
+      "name": "👒┃七七┃App",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Yj1211",
+      "name": "📽️在线直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "奈飞中文",
+      "name": "🎗┃奈飞┃秒播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://qrh.yimkj.cn/ym/lib/ttkx.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: qrh.yimkj.cn",
+          "md5": null
+        },
+        {
+          "url": "http://qrh.yimkj.cn/ym/lib/nfzw.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: qrh.yimkj.cn",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Kanqiu",
+      "name": "⚽88看球",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "九六",
+      "name": "🎀┃九六┃直连",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Aid",
+      "name": "🚑急救教学",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Auete",
+      "name": "🏝┃Aue┃无广",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://auete.pro/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) LibreSSL/3.3.6: error:1404B438:SSL routines:ST_CONNECT:tlsv1 alert internal error",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "熊掌",
+      "name": "🐻┃熊掌┃高清",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://xzcjz.com/api.php/provide/vod",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: xzcjz.com",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_WoGG",
+      "name": "👽玩偶哥哥",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$https://www.wogg.xyz/$$$弹",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "新6V",
+      "name": "🧲┃新6V┃磁力",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://www.xb6v.com/",
+          "ok": false,
+          "status": "200",
+          "bytes": 52114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "ikunzy",
+      "name": "🐓┃爱坤┃资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://ikunzyapi.com/api.php/provide/vod",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "YiSo",
+      "name": "🆎易搜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_天天",
+      "name": "💡┃天天┃影视",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://tv.nxog.top/m/jar.php?id=ou",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (56) Recv failure: Connection reset by peer",
+          "md5": null
+        },
+        {
+          "url": "http://op.ysdqjs.cn",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: op.ysdqjs.cn",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "PanSou",
+      "name": "📀盘搜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Bili",
+      "name": "🅱┃哔哔┃合集",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://www.lyyytv.cn/yt/bili/bili.json",
+          "ok": false,
+          "status": "404",
+          "bytes": 146,
+          "reason": "HTTP 404",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "UpYun",
+      "name": "☁️UP云搜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "赛文",
+      "name": "🍩┃赛文┃资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xiaohu.xzam.cn/jar/1.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: xiaohu.xzam.cn",
+          "md5": null
+        },
+        {
+          "url": "http://xiutan.shiyifacai.com/zuoan/api.php/app/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: xiutan.shiyifacai.com",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "PanSearch",
+      "name": "🙀盘搜索",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "xiaoma_新6V",
+      "name": "🧲新6V┃磁力",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://www.xb6v.com/",
+          "ok": false,
+          "status": "200",
+          "bytes": 52114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Dovx",
+      "name": "😾七夜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "hnzy",
+      "name": "🎥┃红牛┃资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "Zhaozy",
+      "name": "🦊找资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$lmok37266@bazatek.com$$$Yoursmile",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Nbys",
+      "name": "👑泥巴(墙外)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "lzzy",
+      "name": "🎥┃量子┃资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://cj.lziapi.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to cj.lziapi.com port 443 after 5006 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_trj",
+      "name": "🛫唐人街(墙外)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "snzy",
+      "name": "🎥┃索尼┃资源",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://suoniapi.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to suoniapi.com port 443 after 5005 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "农民",
+      "name": "🥝农民",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_310直播",
+      "name": "⚽310直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to github.moeyy.xyz port 443 after 5006 ms: Timeout was reached",
+          "md5": null
+        },
+        {
+          "url": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/js/310直播.js",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to github.moeyy.xyz port 443 after 5002 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "骚火",
+      "name": "💢骚火",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_AppRZ",
+      "name": " 🕵┃忍者┃影视",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rzys.xyz/",
+          "ok": false,
+          "status": "200",
+          "bytes": 13241,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "MV_vod",
+      "name": "⚡┃明星┃MV",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/MTV.json",
+          "ok": false,
+          "status": "200",
+          "bytes": 114,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "奇优",
+      "name": "️💢奇优",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "相声小品",
+      "name": "😍┃相声┃小品",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://tt.iitvba.com/js/相声小品.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: tt.iitvba.com",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "云播",
+      "name": "💢云播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "戏 曲",
+      "name": "👵┃老年┃戏曲",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://tt.iitvba.com/js/戏曲.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: tt.iitvba.com",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_虎牙直播",
+      "name": "🐯虎牙直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "短剧one",
+      "name": "🥰┃短剧┃视频",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://like.xn--z7x900a.live:66/jar/PandaQ231205.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to like.xn--z7x900a.live port 66 after 104 ms: Couldn't connect to server",
+          "md5": null
+        },
+        {
+          "url": "https://d.kstore.space/download/6296/json/短剧.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to d.kstore.space port 443 after 9 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_斗鱼直播",
+      "name": "🐠斗鱼直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "种子短剧",
+      "name": "💮┃短剧┃视频",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://like.xn--z7x900a.live:66/jar/PandaQ231205.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to like.xn--z7x900a.live port 66 after 104 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_有声小说吧",
+      "name": "有声小说吧",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_csp_WoGG",
+      "name": "👽┃玩偶┃4K①",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$https://api.wogg.xyz/$$$弹",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "drpy_js_JRKAN直播",
+      "name": "JRKAN直播",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "玩我哥哥",
+      "name": "测┃玩我┃哥哥",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:55/lib/ttkx.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:55/lib/玩我哥哥.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "短视频",
+      "name": "☘️短视频",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Duopan",
+      "name": "🖍︎┃蜡笔┃云盘",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://duopan.fun/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: duopan.fun",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "玩偶哥哥",
+      "name": "测┃玩偶┃哥哥",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:55/lib/ttkx.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:55/lib/玩偶哥哥.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "酷奇MV",
+      "name": "🎸酷奇MV",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "laoliubei_荐片",
+      "name": "🎬┃荐片┃影视",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://api2.rinhome.com",
+          "ok": false,
+          "status": "200",
+          "bytes": 1326,
+          "reason": "unexpected_response_format",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "玩偶运输车",
+      "name": "测┃玩偶┃运输",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://rihou.vip:55/lib/ttkx.jar",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        },
+        {
+          "url": "http://rihou.vip:55/lib/玩偶运输车.json",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (6) Could not resolve host: rihou.vip",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "csp_Bili",
+      "name": "🅱️哔哩哔哩",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_PanSou",
+      "name": "🦊┃盘搜┃搜索",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "xiaohezi_相声小品",
+      "name": "🅱️相声小品",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "量子资源",
+      "name": "量子资源(切)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://cj.lziapi.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to cj.lziapi.com port 80 after 5006 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_UpYun",
+      "name": "😻┃Up搜┃搜索",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "戏曲",
+      "name": "🅱️戏曲",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "红牛资源",
+      "name": "红牛资源(切)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (35) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "4k_PanSearch",
+      "name": "🙀┃盘Se┃搜索",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "少儿",
+      "name": "🅱️少儿",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "闪电资源",
+      "name": "闪电资源(切)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://sdzyapi.com/api.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (56) Recv failure: Connection reset by peer",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "七夜",
+      "name": "😾┃七夜┃搜索",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+          "ok": false,
+          "status": "403",
+          "bytes": 146,
+          "reason": "HTTP 403",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "小学",
+      "name": "🅱️小学",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "阿里云盘登录",
+      "name": "🐲阿里┃云盘登录",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://tv.nxog.top/m/jar.php?id=ou",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (56) Recv failure: Connection reset by peer",
+          "md5": null
+        },
+        {
+          "url": "http://127.0.0.1:9978/file/TVBox/tok.txt",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "初中",
+      "name": "🅱️初中",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "新浪资源",
+      "name": "新浪资源(切)",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to api.xinlangapi.com port 80 after 5004 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "高中",
+      "name": "🅱️高中",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://xhztv.top/xhz/Yoursmile.jar",
+          "ok": false,
+          "status": "200",
+          "bytes": 520503,
+          "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "还行",
+      "name": "还行",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://m51.gotto.top/api.php/v1.vod",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (28) Failed to connect to m51.gotto.top port 80 after 5002 ms: Timeout was reached",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "laoliubei_七夜",
+      "name": "🔎┃阿里┃七夜",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    },
+    {
+      "key": "laoliubei_Zhaozy",
+      "name": "🔍┃阿里┃Zhaozy",
+      "reason": "dependency_failed",
+      "details": [
+        {
+          "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$zhaoziyuan777$$$qqq111",
+          "ok": false,
+          "status": "000",
+          "bytes": 0,
+          "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+          "md5": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "url": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt",
+      "kind": "jar",
+      "ok": false,
+      "status": "403",
+      "bytes": 146,
+      "reason": "HTTP 403",
+      "md5": null
+    },
+    {
+      "url": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 40922,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/douban.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 13330,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/Yoursmile.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "200",
+      "bytes": 520503,
+      "reason": "curl: (28) Operation timed out after 20004 milliseconds with 520503 out of 909588 bytes received",
+      "md5": null
+    },
+    {
+      "url": "https://www.czzy55.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 2355,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 1117932,
+      "reason": "HTTP 200",
+      "md5": "d9a7b9f8074eb7fac55ac64a5f045227"
+    },
+    {
+      "url": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 6160,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://raw.liucn.cc/box/fty.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 685819,
+      "reason": "HTTP 200",
+      "md5": "3d161697458ecbcd2651a749db761ba1"
+    },
+    {
+      "url": "https://szyyds.cn/tv/x.jpg",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 972016,
+      "reason": "HTTP 200",
+      "md5": "4ce29ce27eeff6a73a230dd92d98ba0c"
+    },
+    {
+      "url": "http://home.jundie.top:81/jar/top98_1.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "404",
+      "bytes": 146,
+      "reason": "HTTP 404",
+      "md5": null
+    },
+    {
+      "url": "http://xh1.xn--yetu07f.icu/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: xh1.xn--yetu07f.icu",
+      "md5": null
+    },
+    {
+      "url": "https://raw.liucn.cc/box/libs/jar/Token.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 821266,
+      "reason": "HTTP 200",
+      "md5": "332d0e5a28640ee88589390ad4a23a39"
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/tvfan/token.txt",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "200",
+      "bytes": 114,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "https://files.catbox.moe/gd1tos.js",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (35) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to caiji.dyttzyapi.com port 80 after 5004 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://github.moeyy.xyz/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to github.moeyy.xyz port 443 after 5006 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://www.6vdy.org/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 52114,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://tyyszy.com/api.php/provide/vod",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (56) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:88/hccx/HeChengChaXiu.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:88/hccx/七新影视.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "https://cj.lziapi.com/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to cj.lziapi.com port 443 after 5006 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://www.ngys8.com/vodshow/id/{cateId}/page{catePg}.html",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: www.ngys8.com",
+      "md5": null
+    },
+    {
+      "url": "http://ffzy.tv/api.php/provide/vod/",
+      "kind": "json",
+      "ok": true,
+      "status": "200",
+      "bytes": 5977,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://api2.rinhome.com",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 1326,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+      "kind": "xml",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to suoniapi.com port 443 after 5006 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://home.jundie.top:666/json/XBiu/zxzj.json",
+      "kind": "text",
+      "ok": false,
+      "status": "401",
+      "bytes": 63,
+      "reason": "HTTP 401",
+      "md5": null
+    },
+    {
+      "url": "http://alist.xn--z7x900a.live/ddrpy2.m.js",
+      "kind": "text",
+      "ok": false,
+      "status": "404",
+      "bytes": 885,
+      "reason": "HTTP 404",
+      "md5": null
+    },
+    {
+      "url": "http://alist.xn--z7x900a.live/JustLive.js",
+      "kind": "text",
+      "ok": false,
+      "status": "404",
+      "bytes": 885,
+      "reason": "HTTP 404",
+      "md5": null
+    },
+    {
+      "url": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to jszyapi.com port 443 after 5000 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://home.jundie.top:666/json/XBiu/auete.json",
+      "kind": "text",
+      "ok": false,
+      "status": "401",
+      "bytes": 63,
+      "reason": "HTTP 401",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:88/hccx/央视大全.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "https://auete.pro/",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (35) LibreSSL/3.3.6: error:1404B438:SSL routines:ST_CONNECT:tlsv1 alert internal error",
+      "md5": null
+    },
+    {
+      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "kind": "json",
+      "ok": true,
+      "status": "200",
+      "bytes": 5228,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "200",
+      "bytes": 1620577,
+      "reason": "curl: (28) Operation timed out after 20005 milliseconds with 1620577 out of 2684075 bytes received",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:88/hccx/py_央视少儿.py",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "https://www.maolvys.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (35) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to suoniapi.com port 443 after 5005 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: lgyy.tv",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:88/hccx/哔哩经典.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "https://www.hdmyy.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: www.hdmyy.com",
+      "md5": null
+    },
+    {
+      "url": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "kind": "json",
+      "ok": true,
+      "status": "200",
+      "bytes": 6476,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://jihulab.com/yw88075/tvbox/-/raw/main/dr/lib/drpy2.min.js",
+      "kind": "text",
+      "ok": false,
+      "status": "404",
+      "bytes": 2532,
+      "reason": "HTTP 404",
+      "md5": null
+    },
+    {
+      "url": "https://jihulab.com/yw88075/tvbox/-/raw/main/dr/js/360%E5%BD%B1%E8%A7%86.js",
+      "kind": "text",
+      "ok": false,
+      "status": "404",
+      "bytes": 2532,
+      "reason": "HTTP 404",
+      "md5": null
+    },
+    {
+      "url": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to bfzyapi.com port 443 after 5003 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+      "kind": "text",
+      "ok": false,
+      "status": "401",
+      "bytes": 63,
+      "reason": "HTTP 401",
+      "md5": null
+    },
+    {
+      "url": "http://home.jundie.top:666/JS/dr_py/js/ddys.js",
+      "kind": "text",
+      "ok": false,
+      "status": "401",
+      "bytes": 63,
+      "reason": "HTTP 401",
+      "md5": null
+    },
+    {
+      "url": "https://video.adminqt.cn/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "429",
+      "bytes": 0,
+      "reason": "HTTP 429",
+      "md5": null
+    },
+    {
+      "url": "https://www.libvio.pw/",
+      "kind": "text",
+      "ok": false,
+      "status": "403",
+      "bytes": 44,
+      "reason": "HTTP 403",
+      "md5": null
+    },
+    {
+      "url": "https://szyyds.cn/js/6F02.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 67948,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://szyyds.cn/js/3c16.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 45892,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js",
+      "kind": "text",
+      "ok": false,
+      "status": "401",
+      "bytes": 63,
+      "reason": "HTTP 401",
+      "md5": null
+    },
+    {
+      "url": "https://szyyds.cn/js/8aae.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 66029,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://www.zbkk.net/vodshow/{cateId}--------{catePg}---.html",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to www.zbkk.net port 443 after 5003 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://szyyds.cn/js/7294.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 16720,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://www.ysgc.fun/vodtype/{cateId}-{catePg}.html",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 6990,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://jihulab.com/xiaohutx/meisha/-/raw/main/1.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 401684,
+      "reason": "HTTP 200",
+      "md5": "bb155c3f0133bbce4756ad52003f5968"
+    },
+    {
+      "url": "https://szyyds.cn/js/930ec.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 10792,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://cokemv.me/vodshow/{cateId}--------{catePg}---.html",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to cokemv.me port 443 after 5006 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://op.ysdqjs.cn$$$null$$$1",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (3) URL rejected: Bad hostname",
+      "md5": null
+    },
+    {
+      "url": "http://xiaohu.xzam.cn/XBPQ/nk.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: xiaohu.xzam.cn",
+      "md5": null
+    },
+    {
+      "url": "http://www.xb6v.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 52114,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://app.kzjtv.com$$$null$$$1",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (3) URL rejected: Bad hostname",
+      "md5": null
+    },
+    {
+      "url": "https://gitee.com/zj521jj/little-tiger-spot/raw/master/jar/HubanTC.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 514160,
+      "reason": "HTTP 200",
+      "md5": "025832987aa9892cb86d9fc7448b47f0"
+    },
+    {
+      "url": "https://www.zxzjhd.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 49896,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to caiji.dyttzyapi.com port 80 after 5002 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to git.yylx.win port 443 after 5003 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://szyyds.cn/tv/jx/兔小贝.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 1009,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/nmys.json",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 114,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:55/lib/drpy2.min.js",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:55/lib/jianpian.js",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "http://aiduanju.vip/",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: aiduanju.vip",
+      "md5": null
+    },
+    {
+      "url": "https://www.czzy77.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 2355,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://qrh.yimkj.cn/ym/lib/ttkx.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: qrh.yimkj.cn",
+      "md5": null
+    },
+    {
+      "url": "http://qrh.yimkj.cn/ym/lib/nfzw.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: qrh.yimkj.cn",
+      "md5": null
+    },
+    {
+      "url": "https://xzcjz.com/api.php/provide/vod",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: xzcjz.com",
+      "md5": null
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$https://www.wogg.xyz/$$$弹",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "https://www.xb6v.com/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 52114,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (35) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "http://tv.nxog.top/m/jar.php?id=ou",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (56) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "http://op.ysdqjs.cn",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: op.ysdqjs.cn",
+      "md5": null
+    },
+    {
+      "url": "http://www.lyyytv.cn/yt/bili/bili.json",
+      "kind": "text",
+      "ok": false,
+      "status": "404",
+      "bytes": 146,
+      "reason": "HTTP 404",
+      "md5": null
+    },
+    {
+      "url": "https://raw.liucn.cc/box/libs/jar/Panda.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 804779,
+      "reason": "HTTP 200",
+      "md5": "888a64f65aab54892980ded5c6da9a6e"
+    },
+    {
+      "url": "http://xiaohu.xzam.cn/jar/1.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: xiaohu.xzam.cn",
+      "md5": null
+    },
+    {
+      "url": "http://xiutan.shiyifacai.com/zuoan/api.php/app/",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: xiutan.shiyifacai.com",
+      "md5": null
+    },
+    {
+      "url": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+      "kind": "json",
+      "ok": true,
+      "status": "200",
+      "bytes": 6969,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (35) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$lmok37266@bazatek.com$$$Yoursmile",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "kind": "json",
+      "ok": true,
+      "status": "200",
+      "bytes": 7169,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://suoniapi.com/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to suoniapi.com port 443 after 5005 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/农民影视.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 20129,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to github.moeyy.xyz port 443 after 5006 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/js/310直播.js",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to github.moeyy.xyz port 443 after 5002 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://rzys.xyz/",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 13241,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/MTV.json",
+      "kind": "text",
+      "ok": false,
+      "status": "200",
+      "bytes": 114,
+      "reason": "unexpected_response_format",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/奇优.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 2087,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://tt.iitvba.com/js/相声小品.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: tt.iitvba.com",
+      "md5": null
+    },
+    {
+      "url": "http://tt.iitvba.com/js/戏曲.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: tt.iitvba.com",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 43671,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/js/虎牙直播.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 22757,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://like.xn--z7x900a.live:66/jar/PandaQ231205.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to like.xn--z7x900a.live port 66 after 104 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "https://d.kstore.space/download/6296/json/短剧.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to d.kstore.space port 443 after 9 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/js/斗鱼直播.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 40246,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/js/有声小说吧.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 1830,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$https://api.wogg.xyz/$$$弹",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/js/lib/drpy.min.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 45207,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/js/JRKAN直播.js",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 1943,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:55/lib/ttkx.jar",
+      "kind": "jar",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:55/lib/玩我哥哥.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "https://duopan.fun/",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: duopan.fun",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:55/lib/玩偶哥哥.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "http://rihou.vip:55/lib/玩偶运输车.json",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (6) Could not resolve host: rihou.vip",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/Bili.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 69470,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://raw.liucn.cc/box/libs/jar/XYQH.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 388112,
+      "reason": "HTTP 200",
+      "md5": "a21ea6f5dd3b5f922b3a7f54d3bd0f16"
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/Blixs.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 5655,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://cj.lziapi.com/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to cj.lziapi.com port 80 after 5006 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/Blixq.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 12356,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/少儿教育.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 12707,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://sdzyapi.com/api.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (56) Recv failure: Connection reset by peer",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/小学课堂.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 31104,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/TVBox/tok.txt",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/初中课堂.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 108327,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "kind": "json",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to api.xinlangapi.com port 80 after 5004 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://xhztv.top/xhz/sub/高中课堂.json",
+      "kind": "text",
+      "ok": true,
+      "status": "200",
+      "bytes": 73689,
+      "reason": "HTTP 200",
+      "md5": null
+    },
+    {
+      "url": "https://xiuxiu-pro.meitudata.com/posters/5199d8f8bcbe3c6d6938ded33cb90596.png",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 1843470,
+      "reason": "HTTP 200",
+      "md5": "5fc50e177e16d0208fa0897c7cfc9c51"
+    },
+    {
+      "url": "http://m51.gotto.top/api.php/v1.vod",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (28) Failed to connect to m51.gotto.top port 80 after 5002 ms: Timeout was reached",
+      "md5": null
+    },
+    {
+      "url": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$zhaoziyuan777$$$qqq111",
+      "kind": "text",
+      "ok": false,
+      "status": "000",
+      "bytes": 0,
+      "reason": "curl: (7) Failed to connect to 127.0.0.1 port 9978 after 0 ms: Couldn't connect to server",
+      "md5": null
+    },
+    {
+      "url": "https://raw.liucn.cc/box/libs/jar/P4.jar",
+      "kind": "jar",
+      "ok": true,
+      "status": "200",
+      "bytes": 804779,
+      "reason": "HTTP 200",
+      "md5": "888a64f65aab54892980ded5c6da9a6e"
+    }
+  ],
+  "limitations": "HTTP and static format checks only; not Android execution or playback validation. Snapshot; no automatic updates. Auxiliary parses and live lists omitted because not audited."
+}
